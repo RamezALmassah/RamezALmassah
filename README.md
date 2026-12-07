@@ -1,7 +1,9 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:050B18,45:102A43,100:0077B6&text=RAMEZ%20ALMASSAH&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=NETWORK%20ENGINEER%20%7C%20SOFTWARE%20DEVELOPER&descSize=13&descAlignY=62&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050B18,50:102A43,100:0077B6&height=250&section=header&text=Ramez%20Almassah&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=NETWORK%20ENGINEER%20%7C%20SOFTWARE%20DEVELOPER&descSize=16&descAlignY=58&animation=fadeIn" />
+
+<br/>
 
 # Ramez Almassah
 
@@ -11,12 +13,12 @@
 
 مهندس شبكات ومطور برمجيات | أعمل على بناء حلول تقنية متكاملة.
 
-<p>
+<br/>
+
 <a href="https://github.com/RamezALmassah">
-<img src="https://img.shields.io/badge/GitHub-RamezALmassah-161B22?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-RamezALmassah-161B22?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <img src="https://img.shields.io/badge/Location-Yemen-0077B6?style=for-the-badge"/>
-</p>
 
 </div>
 
@@ -24,7 +26,7 @@
 
 # 01. ABOUT ME | نبذة عني
 
-**English**
+### English
 
 I'm a technology enthusiast specializing in network engineering and software development.
 
@@ -32,7 +34,7 @@ My work combines network infrastructure, MikroTik administration, application de
 
 I enjoy designing practical systems, solving complex technical challenges, and turning ideas into working solutions.
 
-**العربية**
+### العربية
 
 مهتم بهندسة الشبكات وتطوير البرمجيات، أعمل على تصميم وإدارة البنية التحتية للشبكات، وتطوير التطبيقات، وإدارة قواعد البيانات وبيئات التشغيل.
 
@@ -44,7 +46,7 @@ I enjoy designing practical systems, solving complex technical challenges, and t
 
 ### Network Infrastructure & Routing
 
-<p>
+<p align="left">
 <img src="https://img.shields.io/badge/MikroTik-293239?style=flat-square&logo=mikrotik&logoColor=white"/>
 <img src="https://img.shields.io/badge/RouterOS-v6%20%7C%20v7-0077B6?style=flat-square"/>
 <img src="https://img.shields.io/badge/Hotspot-Management-167DAD?style=flat-square"/>
@@ -84,7 +86,7 @@ I enjoy designing practical systems, solving complex technical challenges, and t
 
 ### Web Development | تطوير الويب
 
-<p>
+<p align="left">
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
@@ -93,7 +95,7 @@ I enjoy designing practical systems, solving complex technical challenges, and t
 
 ### Mobile Development | تطوير تطبيقات الهاتف
 
-<p>
+<p align="left">
 <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
 <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
 <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
@@ -101,7 +103,7 @@ I enjoy designing practical systems, solving complex technical challenges, and t
 
 ### Desktop & Backend Development | تطبيقات سطح المكتب والخلفية
 
-<p>
+<p align="left">
 <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white"/>
 <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
 <img src="https://img.shields.io/badge/ASP.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
@@ -112,7 +114,7 @@ I enjoy designing practical systems, solving complex technical challenges, and t
 
 # 04. DATABASE ENGINEERING | قواعد البيانات
 
-<p>
+<p align="left">
 <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white"/>
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
 <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
@@ -132,7 +134,7 @@ I enjoy designing practical systems, solving complex technical challenges, and t
 
 # 05. DEVOPS & SYSTEMS | الأنظمة والبنية التشغيلية
 
-<p>
+<p align="left">
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
 <img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white"/>
 <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
@@ -167,7 +169,9 @@ A practical software solution for network operations, customer billing, invoices
 
 نظام لإدارة عمليات الشبكة والفواتير وسندات القبض والتحصيل.
 
-**Focus:** Flutter · Dart · SQLite · Drift
+**Technologies**
+
+Flutter · Dart · SQLite · Drift
 
 </td>
 <td width="50%" valign="top">
@@ -180,7 +184,9 @@ A SaaS platform focused on remote network access, VPN infrastructure and MikroTi
 
 منصة لإدارة الوصول عن بُعد والبنية التحتية للشبكات.
 
-**Focus:** .NET · Docker · PostgreSQL · Linux · WireGuard
+**Technologies**
+
+.NET · Docker · PostgreSQL · Linux · WireGuard
 
 </td>
 </tr>
@@ -226,5 +232,9 @@ A SaaS platform focused on remote network access, VPN infrastructure and MikroTi
 <br/>
 
 <sub>© 2026 Ramez Almassah</sub>
+
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0077B6,50:102A43,100:050B18&height=120&section=footer"/>
 
 </div>
