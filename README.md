@@ -1,155 +1,230 @@
 
-<!--
-  GitHub Profile README
-  Author: Ramez Almassah
-  Username: RamezALmassah
--->
-
 <div align="center">
 
-<!-- HEADER BANNER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:0D2818,100:238636&height=200&section=header&text=RAMEZ%20ALMASSAH&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=NETWORK%20ENGINEER%20%7C%20SOFTWARE%20DEVELOPER&descAlignY=58&descSize=15&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:050B18,45:102A43,100:0077B6&text=RAMEZ%20ALMASSAH&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=NETWORK%20ENGINEER%20%7C%20SOFTWARE%20DEVELOPER&descSize=13&descAlignY=62&animation=fadeIn" />
 
-<!-- TYPING INTRO -->
+# Ramez Almassah
+
+### Network Engineer | Software Developer
+
+**Engineering Networks. Building Software. Creating Solutions.**
+
+مهندس شبكات ومطور برمجيات | أعمل على بناء حلول تقنية متكاملة.
+
+<p>
 <a href="https://github.com/RamezALmassah">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=3FB950&center=true&vCenter=true&width=650&lines=Network+Engineer+%7C+%D9%85%D9%87%D9%86%D8%AF%D8%B3+%D8%B4%D8%A8%D9%83%D8%A7%D8%AA;Software+Developer+%7C+%D9%85%D8%B7%D9%88%D8%B1+%D8%A8%D8%B1%D9%85%D8%AC%D9%8A%D8%A7%D8%AA;Web+%7C+Flutter+%7C+Desktop+Development;Building+Solutions+Through+Code" alt="Typing SVG" />
+<img src="https://img.shields.io/badge/GitHub-RamezALmassah-161B22?style=for-the-badge&logo=github"/>
 </a>
-
-<br/>
-
-<a href="https://github.com/RamezALmassah">
-<img src="https://komarev.com/ghpvc/?username=RamezALmassah&style=for-the-badge&color=238636&label=PROFILE+VIEWS" />
-</a>
-<a href="https://github.com/RamezALmassah?tab=followers">
-<img src="https://img.shields.io/github/followers/RamezALmassah?style=for-the-badge&color=238636&label=FOLLOWERS" />
-</a>
+<img src="https://img.shields.io/badge/Location-Yemen-0077B6?style=for-the-badge"/>
+</p>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me | نبذة عني
+# 01. ABOUT ME | نبذة عني
 
 **English**
 
-I'm Ramez Almassah, a technology enthusiast focused on network engineering and software development.
+I'm a technology enthusiast specializing in network engineering and software development.
 
-I enjoy designing network infrastructures, developing applications, and building practical solutions that solve real-world problems.
+My work combines network infrastructure, MikroTik administration, application development, database management, and modern deployment environments.
+
+I enjoy designing practical systems, solving complex technical challenges, and turning ideas into working solutions.
 
 **العربية**
 
-أنا رامز المساح، مهتم بهندسة الشبكات وتطوير البرمجيات.
+مهتم بهندسة الشبكات وتطوير البرمجيات، أعمل على تصميم وإدارة البنية التحتية للشبكات، وتطوير التطبيقات، وإدارة قواعد البيانات وبيئات التشغيل.
 
-أعمل على تصميم البنية التحتية للشبكات، وتطوير التطبيقات، وبناء حلول تقنية عملية لمعالجة المشكلات الواقعية.
-
----
-
-## 🛠️ Technical Skills | المهارات التقنية
-
-### 🌐 Networking & Infrastructure | الشبكات والبنية التحتية
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logo=mikrotik&logoColor=white"/>
-<img src="https://img.shields.io/badge/RouterOS-293239?style=for-the-badge&logo=mikrotik&logoColor=white"/>
-<img src="https://img.shields.io/badge/Networking-0D6E6E?style=for-the-badge&logo=cisco&logoColor=white"/>
-<img src="https://img.shields.io/badge/VLAN-0D6E6E?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/WireGuard-88171A?style=for-the-badge&logo=wireguard&logoColor=white"/>
-
-</div>
-
-### 💻 Web Development | تطوير الويب
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,tailwind" />
-
-</div>
-
-### 📱 Mobile Development | تطوير تطبيقات الهاتف
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=flutter,dart,firebase" />
-
-</div>
-
-### 🖥️ Desktop & Backend Development | تطبيقات سطح المكتب والبرمجة الخلفية
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio" />
-
-</div>
-
-### 🗄️ Database & Tools | قواعد البيانات والأدوات
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=sqlserver,postgres,git,github,vscode,docker,linux" />
-
-</div>
+أهتم ببناء أنظمة عملية وحلول تقنية متكاملة، وتحويل الأفكار إلى مشاريع قابلة للاستخدام والتطوير.
 
 ---
 
-## 🚀 Featured Projects | أبرز المشاريع
+# 02. NETWORK ENGINEERING | هندسة الشبكات
 
-### 01. Nova Net
+### Network Infrastructure & Routing
 
-**Network Management & Billing Solutions**
+<p>
+<img src="https://img.shields.io/badge/MikroTik-293239?style=flat-square&logo=mikrotik&logoColor=white"/>
+<img src="https://img.shields.io/badge/RouterOS-v6%20%7C%20v7-0077B6?style=flat-square"/>
+<img src="https://img.shields.io/badge/Hotspot-Management-167DAD?style=flat-square"/>
+<img src="https://img.shields.io/badge/RADIUS-Authentication-167DAD?style=flat-square"/>
+<img src="https://img.shields.io/badge/VLAN-Networking-167DAD?style=flat-square"/>
+<img src="https://img.shields.io/badge/DHCP-Networking-167DAD?style=flat-square"/>
+<img src="https://img.shields.io/badge/Firewall-Security-167DAD?style=flat-square"/>
+<img src="https://img.shields.io/badge/NAT-Networking-167DAD?style=flat-square"/>
+<img src="https://img.shields.io/badge/Mangle-Traffic_Routing-167DAD?style=flat-square"/>
+<img src="https://img.shields.io/badge/PCC-Load_Distribution-167DAD?style=flat-square"/>
+<img src="https://img.shields.io/badge/Policy_Routing-167DAD?style=flat-square"/>
+<img src="https://img.shields.io/badge/Queues-PCQ-167DAD?style=flat-square"/>
+<img src="https://img.shields.io/badge/WireGuard-VPN-88171A?style=flat-square&logo=wireguard"/>
+<img src="https://img.shields.io/badge/OpenWrt-Firmware-00A000?style=flat-square&logo=openwrt"/>
+<img src="https://img.shields.io/badge/LuCI-Web_Interface-00A000?style=flat-square"/>
+<img src="https://img.shields.io/badge/Ubiquiti-Wireless-0559C9?style=flat-square"/>
+<img src="https://img.shields.io/badge/PowerBeam-M5-0559C9?style=flat-square"/>
+</p>
 
-Solutions for managing network operations, billing, invoices, and customer accounts.
+**Core Areas | مجالات العمل**
 
-حلول لإدارة عمليات الشبكات والفواتير وحسابات العملاء.
-
-**Technologies:** Flutter · Dart · SQLite
-
-### 02. MAXPRO
-
-**Network Infrastructure & Remote Management**
-
-A project focused on network management, remote connectivity, and infrastructure automation.
-
-مشروع يركز على إدارة الشبكات والاتصال عن بُعد وأتمتة البنية التحتية.
-
-**Technologies:** ASP.NET · C# · MikroTik · WireGuard
+- Router Configuration & Management
+- Hotspot & User Manager
+- RADIUS Authentication
+- VLAN Architecture & DHCP
+- Firewall, NAT & Mangle
+- Multi-WAN & PCC Distribution
+- Policy-Based Routing
+- Queue Management & PCQ
+- WireGuard VPN
+- OpenWrt & LuCI
+- Wireless Network Infrastructure
 
 ---
 
-## 📊 GitHub Statistics | إحصائيات GitHub
+# 03. SOFTWARE DEVELOPMENT | تطوير البرمجيات
 
-<div align="center">
+### Web Development | تطوير الويب
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=RamezALmassah&show_icons=true&theme=github_dark&hide_border=true&title_color=3FB950&icon_color=3FB950&text_color=C9D1D9&bg_color=0D1117" />
+<p>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
+</p>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RamezALmassah&layout=compact&theme=github_dark&hide_border=true&title_color=3FB950&text_color=C9D1D9&bg_color=0D1117" />
+### Mobile Development | تطوير تطبيقات الهاتف
 
-<br/>
+<p>
+<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
+<img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
+</p>
 
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=RamezALmassah&theme=dark&hide_border=true&background=0D1117&ring=3FB950&fire=3FB950&currStreakLabel=3FB950" />
+### Desktop & Backend Development | تطبيقات سطح المكتب والخلفية
 
-</div>
+<p>
+<img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white"/>
+<img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
+<img src="https://img.shields.io/badge/ASP.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
+<img src="https://img.shields.io/badge/Windows_Forms-512BD4?style=flat-square"/>
+</p>
 
 ---
 
-## 📫 Connect With Me | تواصل معي
+# 04. DATABASE ENGINEERING | قواعد البيانات
+
+<p>
+<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
+<img src="https://img.shields.io/badge/Drift-SQLite-0077B6?style=flat-square"/>
+</p>
+
+**Database Technologies**
+
+- Relational Database Design
+- SQL Server Database Management
+- PostgreSQL
+- SQLite & Drift
+- Database Transactions
+- Data Integrity & Backup
+
+---
+
+# 05. DEVOPS & SYSTEMS | الأنظمة والبنية التشغيلية
+
+<p>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
+<img src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white"/>
+<img src="https://img.shields.io/badge/WSL2-0078D4?style=flat-square&logo=windows&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+</p>
+
+**Development Environments**
+
+- Docker & Container Management
+- Docker Compose
+- Linux & Ubuntu
+- Windows Subsystem for Linux (WSL2)
+- Git Version Control
+- GitHub Repository Management
+
+---
+
+# 06. FEATURED PROJECTS | المشاريع المميزة
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>Nova Net</h3>
+
+**Network & Business Management**
+
+A practical software solution for network operations, customer billing, invoices and payment collection.
+
+نظام لإدارة عمليات الشبكة والفواتير وسندات القبض والتحصيل.
+
+**Focus:** Flutter · Dart · SQLite · Drift
+
+</td>
+<td width="50%" valign="top">
+
+<h3>MAXPRO</h3>
+
+**Network Access & VPN Infrastructure**
+
+A SaaS platform focused on remote network access, VPN infrastructure and MikroTik integration.
+
+منصة لإدارة الوصول عن بُعد والبنية التحتية للشبكات.
+
+**Focus:** .NET · Docker · PostgreSQL · Linux · WireGuard
+
+</td>
+</tr>
+</table>
 
 <div align="center">
 
-<a href="https://github.com/RamezALmassah">
-<img src="https://img.shields.io/badge/GitHub-RamezALmassah-181717?style=for-the-badge&logo=github" />
+<a href="https://github.com/RamezALmassah?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-0077B6?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
 
 ---
 
+# 07. CURRENT FOCUS | اهتماماتي الحالية
+
+- Network Infrastructure & Automation
+- Advanced MikroTik Management
+- Software Architecture
+- Flutter Application Development
+- .NET Application Development
+- VPN & Remote Access Solutions
+- Database Design & Reliability
+- Containerized Applications
+
+---
+
+# 08. CONNECT | التواصل
+
 <div align="center">
 
-**"Building the future, one line of code at a time."**
+<a href="https://github.com/RamezALmassah">
+<img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-**"نبني المستقبل، سطرًا برمجيًا بعد سطر."**
+<br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:238636,50:0D2818,100:050505&height=100&section=footer" />
+**Engineering Networks. Building Software. Creating Impact.**
+
+**هندسة الشبكات، تطوير البرمجيات، وصناعة الحلول.**
+
+<br/>
+
+<sub>© 2026 Ramez Almassah</sub>
 
 </div>
